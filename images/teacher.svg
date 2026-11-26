@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1100" width="1000" height="1100"><title>TAÑBA — обложка, эскиз</title><g transform="rotate(-2 500 550)"><g transform="translate(250 140)"><path d="M500 10 L516 18 L516 713 L490 713" fill="#F4EFE6" stroke="#1C1A17" stroke-width="1.5" stroke-linejoin="round"/><path d="M503 15 V709" stroke="#1C1A17" stroke-width=".6" opacity=".5"/><path d="M506 16 V709" stroke="#1C1A17" stroke-width=".6" opacity=".5"/><path d="M509 17 V709" stroke="#1C1A17" stroke-width=".6" opacity=".5"/><path d="M512 18 V709" stroke="#1C1A17" stroke-width=".6" opacity=".5"/><path d="M150 703 V759 l7 -9 l7 9 V703" fill="#8E2A1E" stroke="#1C1A17" stroke-width="1.5" stroke-linejoin="round"/><clipPath id="c8xcic"><rect width="500" height="707" rx="10"/></clipPath><rect width="500" height="707" rx="10" fill="#8E2A1E" stroke="#1C1A17" stroke-width="2"/><path d="M22 4 V703" stroke="#F4EFE6" stroke-width="1" opacity=".55" stroke-dasharray="3 5"/><g fill="none" stroke="#F4EFE6" stroke-width="6" transform="translate(180.76923076923077 141.4) scale(1.9230769230769231)" opacity=".95">
+  <path d="M18 74 V30 C18 16 8 10 4 18 C1 24 6 29 11 26"/>
+  <path d="M54 74 V30 C54 16 64 10 68 18 C71 24 66 29 61 26"/>
+  <path d="M18 50 H54"/>
+  <path d="M54 70.5 H64 V84"/></g><g clip-path="url(#c8xcic)"><g fill="none" stroke="#F4EFE6" stroke-width="5.04" transform="translate(-20 603) scale(0.8333333333333334)"><g transform="translate(0 0)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(40 84) scale(1 -1)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(80 0)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(120 84) scale(1 -1)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(160 0)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(200 84) scale(1 -1)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(240 0)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(280 84) scale(1 -1)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(320 0)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(360 84) scale(1 -1)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(400 0)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(440 84) scale(1 -1)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(480 0)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(520 84) scale(1 -1)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(560 0)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(600 84) scale(1 -1)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(640 0)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(680 84) scale(1 -1)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(720 0)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g><g transform="translate(760 84) scale(1 -1)">
+  <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+  <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/></g></g></g></g></g></svg>

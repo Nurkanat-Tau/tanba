@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!--
+    Заголовок, описание и Open Graph ниже — единственный текст в этом файле.
+    Их читают WhatsApp/Instagram при пересылке ссылки, а они не запускают JS.
+    Видимые на сайте тексты меняются в content.js.
+  -->
+  <title>TAÑBA — Өз таңбаңды қалдыр</title>
+  <meta name="description" content="Қазақ ою-өрнегімен безендірілген премиум күнделік. Іші үш тілде: қазақша, орысша, ағылшынша.">
+  <meta name="theme-color" content="#F4EFE6">
+  <!-- Пока сайт — превью с заглушками, просим поисковики его не индексировать. Уберите эту строку перед запуском. -->
+  <meta name="robots" content="noindex">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TAÑBA">
+  <meta property="og:locale" content="kk_KZ">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:title" content="TAÑBA — Өз таңбаңды қалдыр">
+  <meta property="og:description" content="Қазақ ою-өрнегімен безендірілген премиум күнделік. Іші үш тілде: қазақша, орысша, ағылшынша.">
+  <!-- Когда подключите свой домен, замените адреса на https://tanba.kz/... -->
+  <meta property="og:url" content="https://nurkanat-tau.github.io/tanba/">
+  <meta property="og:image" content="https://nurkanat-tau.github.io/tanba/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TAÑBA күнделігі">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="preload" href="fonts/lora-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/golos-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!--
+    Графика бренда. Описана один раз, дальше используется через <use href="#...">.
+    #tamga — знак TAÑBA: буква Ң с рогами. #horn — элемент орнамента қошқар мүйіз.
+    Те же формы — в tools/sketches.js и tools/render.html (менять во всех трёх местах).
+  -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="tamga" viewBox="0 0 72 84">
+      <g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+        <path d="M18 74 V30 C18 16 8 10 4 18 C1 24 6 29 11 26"/>
+        <path d="M54 74 V30 C54 16 64 10 68 18 C71 24 66 29 61 26"/>
+        <path d="M18 50 H54"/>
+        <path d="M54 70.5 H64 V84"/>
+      </g>
+    </symbol>
+    <symbol id="horn" viewBox="0 0 80 60">
+      <g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="butt">
+        <path d="M40 60 V40 C40 22 54 12 66 16 C76 20 76 34 66 36 C59 37 57 29 62 27"/>
+        <path d="M40 40 C40 22 26 12 14 16 C4 20 4 34 14 36 C21 37 23 29 18 27"/>
+      </g>
+    </symbol>
+    <pattern id="band" width="80" height="84" patternUnits="userSpaceOnUse" patternTransform="scale(.5)">
+      <use href="#horn" width="80" height="60"/>
+      <g transform="translate(40 84) scale(1 -1)"><use href="#horn" width="80" height="60"/></g>
+      <g transform="translate(-40 84) scale(1 -1)"><use href="#horn" width="80" height="60"/></g>
+    </pattern>
+    <symbol id="wa-icon" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M4.2 19.8l1.1-3.9A8.4 8.4 0 1 1 8.4 19l-4.2.8z"/>
+      <path fill="currentColor" d="M9.3 7.6c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.1-.1.3 0 .5.6 1 1.4 1.8 2.5 2.4.2.1.4.1.5-.1l.6-.7c.1-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .9-.7 1.7-1.6 1.8-1.1.1-2.6-.4-4-1.7-1.5-1.4-2.3-3-2.3-4.1 0-.9.6-1.6 1.2-1.7z"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main" data-t="skipLink"></a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" data-t-attr="aria-label:logoLabel">
+        <svg class="logo-mark" viewBox="0 0 72 84" aria-hidden="true" focusable="false"><use href="#tamga"/></svg>
+        <span class="logo-word" aria-hidden="true">TAÑBA</span>
+      </a>
+      <div class="lang-switch" role="group" data-t-attr="aria-label:langSwitchLabel">
+        <button type="button" data-lang="kk" lang="kk"></button>
+        <button type="button" data-lang="ru" lang="ru"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Первый экран: печать-знак, слоган, факты, эскиз, полоса орнамента -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <div class="seal" aria-hidden="true"><svg viewBox="0 0 72 84"><use href="#tamga"/></svg></div>
+          <h1 class="hero-slogan" data-t="hero.slogan"></h1>
+          <p class="hero-lead" data-t="hero.lead"></p>
+          <div class="hero-actions">
+            <a class="btn" href="#waitlist" data-t="hero.cta"></a>
+            <a class="link-arrow" href="#gifts" data-t="hero.ctaGift"></a>
+          </div>
+          <ul class="facts" data-list="hero.facts"></ul>
+        </div>
+        <figure class="hero-media">
+          <img data-img="hero" width="1200" height="1400" decoding="async" data-t-attr="alt:hero.imageAlt" alt="">
+          <figcaption class="sketch-note" data-t="hero.sketchNote"></figcaption>
+        </figure>
+      </div>
+      <svg class="band band-red" aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="url(#band)"/></svg>
+    </section>
+
+    <!-- 2. Три слова: красная панель, орнамент меняет фон и фигуру местами -->
+    <section class="words" aria-labelledby="words-title">
+      <div class="wrap">
+        <h2 id="words-title" data-t="words.title"></h2>
+        <p class="words-intro" data-t="words.intro"></p>
+        <dl class="glossary" data-list="words.items"></dl>
+        <div class="sign">
+          <svg class="sign-mark" viewBox="0 0 72 84" aria-hidden="true"><use href="#tamga"/></svg>
+          <div>
+            <h3 data-t="words.signTitle"></h3>
+            <p data-t="words.signText"></p>
+          </div>
+        </div>
+      </div>
+      <svg class="band band-paper" aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="url(#band)"/></svg>
+    </section>
+
+    <!-- 3. Что внутри -->
+    <section class="section features" aria-labelledby="features-title">
+      <div class="wrap features-grid">
+        <div>
+          <h2 id="features-title" data-t="features.title"></h2>
+          <dl class="spec" data-list="features.items"></dl>
+        </div>
+        <figure class="features-media">
+          <img data-img="spread" width="1600" height="1100" loading="lazy" decoding="async" data-t-attr="alt:features.imageAlt" alt="">
+          <figcaption class="sketch-note" data-t="hero.sketchNote"></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4. Две версии -->
+    <section class="section versions" aria-labelledby="versions-title">
+      <div class="wrap">
+        <h2 id="versions-title" data-t="versions.title"></h2>
+        <div class="version-grid" data-list="versions.items"></div>
+      </div>
+    </section>
+
+    <!-- 5. Первый тираж: 50, правило, шаги, цена -->
+    <section class="section edition" aria-labelledby="edition-title">
+      <div class="wrap edition-grid">
+        <div class="edition-number" aria-hidden="true">
+          <span class="num" data-t="edition.number"></span>
+          <span class="num-caption" data-t="edition.numberCaption"></span>
+        </div>
+        <div>
+          <h2 id="edition-title" data-t="edition.title"></h2>
+          <p class="edition-text" data-t="edition.text"></p>
+          <ol class="steps" data-list="edition.steps"></ol>
+          <div class="price">
+            <p class="price-label" data-t="edition.priceLabel"></p>
+            <p class="price-value" data-t="edition.price"></p>
+            <p class="price-note" data-t="edition.priceNote"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Форма -->
+    <section class="section waitlist" id="waitlist" aria-labelledby="form-title" tabindex="-1">
+      <div class="wrap form-wrap">
+        <h2 id="form-title" data-t="form.title"></h2>
+        <p class="form-intro" data-t="form.intro"></p>
+
+        <form class="form" id="waitlist-form" novalidate>
+          <p class="form-summary" id="form-summary" role="alert" hidden></p>
+
+          <div class="field">
+            <label for="f-name" data-t="form.nameLabel"></label>
+            <input id="f-name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="err-name">
+            <p class="field-error" id="err-name" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="f-phone" data-t="form.phoneLabel"></label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 7__ ___ __ __" required aria-describedby="hint-phone err-phone">
+            <p class="field-hint" id="hint-phone" data-t="form.phoneHint"></p>
+            <p class="field-error" id="err-phone" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="f-city"><span data-t="form.cityLabel"></span> <span class="optional" data-t="form.optional"></span></label>
+            <div class="select-wrap"><select id="f-city" name="city"></select></div>
+          </div>
+
+          <fieldset class="field">
+            <legend><span data-t="form.versionLabel"></span> <span class="optional" data-t="form.optional"></span></legend>
+            <div class="choices" id="version-choices"></div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend><span data-t="form.purposeLabel"></span> <span class="optional" data-t="form.optional"></span></legend>
+            <div class="choices" id="purpose-choices"></div>
+          </fieldset>
+
+          <!-- Ловушка для ботов: люди это поле не видят -->
+          <div class="hp" aria-hidden="true">
+            <label for="f-website">Website</label>
+            <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="field">
+            <label class="check" for="f-consent">
+              <input id="f-consent" name="consent" type="checkbox" required aria-describedby="err-consent">
+              <span data-t="form.consent"></span>
+            </label>
+            <a class="consent-link" href="privacy.html" data-t="form.consentLink"></a>
+            <p class="field-error" id="err-consent" hidden></p>
+          </div>
+
+          <button class="btn btn-block" type="submit" id="f-submit" data-t="form.submit"></button>
+        </form>
+
+        <div class="form-result" id="form-success" role="status" tabindex="-1" hidden>
+          <div class="seal seal-small" aria-hidden="true"><svg viewBox="0 0 72 84"><use href="#tamga"/></svg></div>
+          <p class="result-title" data-t="form.successTitle"></p>
+          <p class="result-text" id="success-text"></p>
+        </div>
+
+        <div class="form-result form-fail" id="form-fail" role="alert" tabindex="-1" hidden>
+          <p class="result-title" data-t="form.failTitle"></p>
+          <p class="result-text" data-t="form.failText"></p>
+          <a class="btn btn-outline" id="fail-wa" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa-icon"/></svg>
+            <span data-t="form.failButton"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Компаниям и школам -->
+    <section class="gifts" id="gifts" aria-labelledby="gifts-title">
+      <div class="wrap gifts-grid">
+        <svg class="gifts-mark" viewBox="0 0 72 84" aria-hidden="true"><use href="#tamga"/></svg>
+        <div>
+          <h2 id="gifts-title" data-t="gifts.title"></h2>
+          <p class="gifts-text" data-t="gifts.text"></p>
+          <p class="gifts-note" data-t="gifts.note" data-hide-placeholder></p>
+          <a class="btn btn-light js-wa-gift" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa-icon"/></svg>
+            <span data-t="gifts.cta"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. О нас (скрыт, пока founders.text пустой) -->
+    <section class="section founders" id="founders" aria-labelledby="founders-title" hidden>
+      <div class="wrap narrow">
+        <h2 id="founders-title" data-t="founders.title"></h2>
+        <p class="founders-text" id="founders-text"></p>
+      </div>
+    </section>
+
+    <!-- 9. Вопросы -->
+    <section class="section faq" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <h2 id="faq-title" data-t="faq.title"></h2>
+        <div class="faq-list" data-list="faq.items"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <svg class="footer-mark" viewBox="0 0 72 84" aria-hidden="true"><use href="#tamga"/></svg>
+        <p class="footer-word">TAÑBA</p>
+        <p data-t="footer.design"></p>
+        <p data-t="footer.ornament"></p>
+      </div>
+      <div class="footer-links">
+        <a class="btn btn-light js-wa" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa-icon"/></svg>
+          <span data-t="footer.whatsapp"></span>
+        </a>
+        <a class="footer-link" id="insta-link" target="_blank" rel="noopener" hidden></a>
+        <a class="footer-link" href="privacy.html" data-t="footer.privacy"></a>
+      </div>
+      <p class="footer-seller" data-t="footer.seller"></p>
+      <p class="footer-copy">© <span id="year">2026</span> TAÑBA</p>
+    </div>
+  </footer>
+
+  <a class="wa-float js-wa" target="_blank" rel="noopener" data-t-attr="aria-label:whatsappFloatLabel">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa-icon"/></svg>
+  </a>
+
+  <script src="config.js"></script>
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
